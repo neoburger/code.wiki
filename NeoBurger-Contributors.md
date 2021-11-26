@@ -4,11 +4,11 @@
 | `NaBAgpE17vm4dfA4RARbiXUcf5DW7yGfDL` | ANON | 2021-09-10 | --- |
 | RESERVED | ANON | 2021-09-10 | --- |
 | `NPC8XP8F9vbonWtoSsC4F1pog7d73hy1Fs` | Hecate2 | 2021-09-13 | --- |
-| RESERVED | ANON | 2021-09-16 | --- |
+| `NhAhgt6bVrFBhuQSN1xH9D923gUytyE1aJ` | Ryu | 2021-09-16 | --- |
 | `NXcX2vy2ohCuPtTsrhg4QMmo2nsH94u4eR` | ANON | 2021-09-16 | --- |
 | RESERVED | ANON | 2021-09-17 | --- |
 | `Nd5pB8Qu6V1orRgPRo8d2Tf8SjL4fEug3X` | ANON | 2021-09-17 | --- |
-| `NhAhgt6bVrFBhuQSN1xH9D923gUytyE1aJ` | Ryu | 2021-09-22 | --- |
+| RESERVED | ANON | 2021-09-22 | --- |
 | RESERVED | ANON | 2021-09-28 | --- |
 | `Ni4euu5rFh3uasrDQqd8Ay5iKU6naY74nG` | Łùççï | 2021-09-29 | --- |
 | `NVUgsDqUeGjgg2LDgg4u8mgN2WsBzWayb2` | Love_NeoBurger | 2021-09-29 | --- |
