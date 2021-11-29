@@ -1,3 +1,7 @@
+NeoBurger is built by many volunteer contributors and most of long term contributors are listed below
+
+> name is optional due to privacy concerns
+
 | Neo Address | Name | Start Time |  Reward Claim Time |
 | --- | --- | --- | --- |
 | `NfgJDvxqwQ4GmJkBcSVhH77dY7B4pSjQim` | vang1ong7ang | 2021-09-10 | --- |
@@ -17,5 +21,3 @@
 | `NfVCChsX7d6mvwMiFNZWWXA75Rsdw1AxL3` | cloud8little | 2021-10-20 | --- |
 | `Nj5hsLbX7mtEvRaZD8RM1FitGEn1mPFWCw` | eeee | 2021-10-20 | --- |
 | `NQeoekyFN686uMh7Ux8E2s1rNxNoa74LqF` | Mizuno | 2021-10-28 | --- |
-
-> name is optional because of privacy concerns.
