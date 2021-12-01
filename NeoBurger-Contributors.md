@@ -25,7 +25,6 @@ Long term contributors who continuously contribute for more than 256 days are ab
 | `Ni4euu5rFh3uasrDQqd8Ay5iKU6naY74nG` | Łùççï | 2021-09-29 | --- |
 | `NVUgsDqUeGjgg2LDgg4u8mgN2WsBzWayb2` | Love_NeoBurger | 2021-09-29 | --- |
 | `NNyopWiLniWYvJBjRhUWHWNP1w8dpKFxvH` | Neo to the moon | 2021-09-29 | --- |
-| RESERVED | *ANON* | 2021-09-29 | --- |
 | `NfVCChsX7d6mvwMiFNZWWXA75Rsdw1AxL3` | cloud8little | 2021-10-20 | --- |
 | `Nj5hsLbX7mtEvRaZD8RM1FitGEn1mPFWCw` | eeee | 2021-10-20 | --- |
 | `NQeoekyFN686uMh7Ux8E2s1rNxNoa74LqF` | Mizuno | 2021-10-28 | --- |
