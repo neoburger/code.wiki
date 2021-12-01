@@ -1,4 +1,12 @@
-NeoBurger is built by many volunteer contributors and most of long term contributors are listed below
+# NeoBurger Contributors
+
+**NeoBurger is built by volunteer contributors, which means there is never an official team, never a foundation, never a founder, never a leader in NeoBurger.**
+
+The ownership of NeoBurger project belongs to all *NoBug* holders - one coin, one vote.
+
+Long term contributors who continuously contribute for more than 256 days are able to claim their contributor reward. (see NeoBuger Governance Token TODO: :link:).
+
+## List of Long Term Contributors
 
 > name is optional due to privacy concerns
 
@@ -21,3 +29,4 @@ NeoBurger is built by many volunteer contributors and most of long term contribu
 | `NfVCChsX7d6mvwMiFNZWWXA75Rsdw1AxL3` | cloud8little | 2021-10-20 | --- |
 | `Nj5hsLbX7mtEvRaZD8RM1FitGEn1mPFWCw` | eeee | 2021-10-20 | --- |
 | `NQeoekyFN686uMh7Ux8E2s1rNxNoa74LqF` | Mizuno | 2021-10-28 | --- |
+
