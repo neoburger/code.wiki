@@ -1,6 +1,7 @@
 # NeoBurger Airdrop for Early Users Event 1
 
-- block height `643564`
+- snapshot block height `643564`
+- last transaction hash: `0x2ef737392e3224acac3dd5968245456b4fd346ad901307fcdd95b923f7bd0368`
 - *bNEO* total supply target: `65536`
 - total *NoBug* reward: `5404319.5528445952`
 - *NoBug* reward per *bNEO*: `82.4633720832`
@@ -160,3 +161,5 @@
 | `NKv4x7nox3ucCep2JmagUY25n329m8Vmiy` | `1.0`     | `82.4633720832`     |
 | `Nj9JiigBQDV6P27FvKXbQnJHRqkesACqud` | `1.0`     | `82.4633720832`     |
 | `NLzUY9UXmYaWHJzBGok58h1PZRX5ML9EXt` | `1.0`     | `82.4633720832`     |
+
+> `NYBjKno8nFxHuNuVAwVykLhL3efrbmZ92x` deposited `2598` *NEO* at transaction `0x2ef737392e3224acac3dd5968245456b4fd346ad901307fcdd95b923f7bd0368`, which change total supply of *bNEO* from `64487` to `67085`. Only`1049.0` *bNEO* in this transaction will be calculated because our target is `65536`.
