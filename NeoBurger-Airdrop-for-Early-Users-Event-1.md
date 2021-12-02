@@ -162,4 +162,4 @@
 | `Nj9JiigBQDV6P27FvKXbQnJHRqkesACqud` | `1.0`     | `82.4633720832`     |
 | `NLzUY9UXmYaWHJzBGok58h1PZRX5ML9EXt` | `1.0`     | `82.4633720832`     |
 
-> `NYBjKno8nFxHuNuVAwVykLhL3efrbmZ92x` deposited `2598` *NEO* at transaction `0x2ef737392e3224acac3dd5968245456b4fd346ad901307fcdd95b923f7bd0368`, which change total supply of *bNEO* from `64487` to `67085`. Only`1049.0` *bNEO* in this transaction will be calculated because our target is `65536`.
+> `NYBjKno8nFxHuNuVAwVykLhL3efrbmZ92x` deposited `2598` *NEO* at transaction `0x2ef737392e3224acac3dd5968245456b4fd346ad901307fcdd95b923f7bd0368`, which changed the total supply of *bNEO* from `64487` to `67085`. Only`1049.0` *bNEO* in this transaction will be calculated because our target is `65536`.
