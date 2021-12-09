@@ -29,4 +29,6 @@ Long term contributors who continuously contribute for more than 256 days are ab
 | `NfVCChsX7d6mvwMiFNZWWXA75Rsdw1AxL3` | cloud8little | 2021-10-20 | --- |
 | `Nj5hsLbX7mtEvRaZD8RM1FitGEn1mPFWCw` | eeee | 2021-10-20 | --- |
 | `NQeoekyFN686uMh7Ux8E2s1rNxNoa74LqF` | Mizuno | 2021-10-28 | --- |
+| `NZ5b8UznXRwXha7wcopjPpZshbrcVk96mi` | NeoDashboard | 2021-12-01 | --- |
+
 
