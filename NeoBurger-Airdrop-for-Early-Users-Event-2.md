@@ -1,3 +1,8 @@
+# NeoBurger Airdrop for Early Users Event 1
+
+- total *NoBug* reward: `10808639.10568919`
+
+## Airdrop List
 
 | address                              | *NoBug* reward      |
 | ------------------------------------ | ------------------- |
